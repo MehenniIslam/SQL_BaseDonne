@@ -1,0 +1,47 @@
+﻿Code_Site;Nom_Site;latitude;longitude;Type_de_site;Departement;Arrondissement;nom_site_ang;site
+HDV;Hôtel de Ville;48,8563881;2,35222203;2;75;4;La Chapelle Arena;HDV
+EIF;Stade Tour Eiffel;48,85613;2,2978;5;75;7;Parc des Princes;EIF
+INV;Invalides;48,85704803;2,31283593;2;75;7;Marseille Marina;INV
+GRP;Grand Palais;48,86616355;2,3125474;3;75;8;Trocadéro;GRP
+LC1;La Concorde 1;48,86640642;2,32119515;2;75;8;Bordeaux Stadium;LC1
+LC2;La Concorde 2;48,86504456;2,32119516;2;75;8;Lyon Stadium;LC2
+LC3;La Concorde 3;48,86486788;2,32139191;2;75;8;Paris La Defense Arena;LC3
+LC4;La Concorde 4;48,86573765;2,3220383;2;75;8;North Paris Arena;LC4
+LCO;La Concorde;48,86570357;2,321214226;2;75;8;South Paris Arena 1;LCO
+PDP;Parc des Princes;48,84156974;2,2530487;5;75;16;Bercy Arena;PDP
+RGA;Stade Roland Garros;48,845968;2,253522;5;75;16;Champ-de-Mars Arena;RGA
+TRO;Trocadéro;48,85972558;2,29221884;2;75;16;La Beaujoire Stadium;TRO
+CPL;Arena Porte de la Chapelle;48,8997292;2,3605141;3;75;18;La Concorde 2;CPL
+MAM;Marina de Marseille;43,2661;5,3678;1;13;;Elancourt Hill;MAM
+MRS;Stade de Marseille;43,2698;5,3959;5;13;;Château de Versailles;MRS
+BOR;Stade de Bordeaux;44,8974;-0,5616;5;33;;Grand Palais;BOR
+LYO;Stade de Lyon;45,76514165;4,98199275;5;69;;Nautical St - White water;LYO
+DEF;Paris La Défense Arena;48,8954;2,2294;3;92;;;DEF
+NPA;Arena Paris Nord;48,9721;2,5149;3;93;;Aquatics Centre;NPA
+SP1;Arena Paris Sud 1;48,832968;2,2840069;3;75;15;;SP1
+SP4;Arena Paris Sud 4;48,830184;2,289033;3;75;15;Chateauroux Shooting Ctr;SP4
+SP6;Arena Paris Sud 6;48,829381;2,290865;3;75;15;Le Bourget Climbing Venue;SP6
+VN1;Stade nautique de Vaires-sur-Marne - bassin d'eaux calmes;48,8623;2,6348;5;77;;National Velodrome;VN1
+VN2;Stade nautique de Vaires-sur-Marne - stade d'eaux vives;48,8622321;2,639546361;5;77;;BMX Stadium;VN2
+ELA;Colline d’Elancourt;48,78981063;1,9642379;4;78;;Roland-Garros Stadium;ELA
+VER;Château de Versailles;48,81432266;2,08452588;2;78;;Geoffroy-Guichard Stadium;VER
+TAH;Tahiti Teahupo'o;-17,86693;-149,25208;4;987;;Pierre Mauroy Stadium;TAH
+ALX;Pont Alexandre III;48,8637;2,3134;2;75;8;#N/A;ALX
+AQC;Centre Aquatique;48,923723;2,35578;1;93;;Eiffel Tower Stadium;AQC
+BCY;Arena Bercy;48,83863;2,378597;3;75;12;Invalides;BCY
+CDM;Arena Champ de Mars;48,8531;2,30252;3;75;7;La Concorde 1;CDM
+CSB;Clichy-sous-Bois;48,906345;2,553544;4;93;;La Concorde 3;CSB
+CTX;Centre national de tir de Châteauroux;46,8157;1,7582;2;36;;La Concorde 4;CTX
+LBO;Site d’escalade du Bourget;48,93693402;2,41997931;4;93;;;LBO
+LCS;La Courneuve;48,9372382;2,3994101;2;93;;South Paris Arena 4;LCS
+LGN;Golf National;48,7532;2,0758;4;78;;South Paris Arena 6;LGN
+LIL;Stade Pierre Mauroy;50,61190661;3,13047318;5;59;;Nautical St - Flat water;LIL
+NAN;Stade de la Beaujoire;47,25593494;-1,52469927;5;44;;Teahupo'o, Tahiti;NAN
+NIC;Stade de Nice;43,7051;7,1926;5;06;;Pont Alexandre III;NIC
+STA;Stade de France;48,924475;2,360127;5;93;;;STA
+STE;Stade Geoffroy-Guichard;45,4607;4,3902;5;42;;Le Golf National;STE
+VE1;Vélodrome National de Saint-Quentin-en-Yvelines;48,78800979;2,03498269;6;78;;Nice Stadium;VE1
+VE2;Stade BMX de Saint-Quentin-en-Yvelines;48,78800979;2,03498269;5;78;;Stade de France;VE2
+YDM;Stade Yves-du-Manoir;48,92934371;2,24777122;5;92;;Yves-du-Manoir Stadium;YDM
+TRE;Tour Eiffel;48,858093;2,294694;2;75;7;Eiffel Tower;TRE
+CHE;Les Champs-Elysées;48,8699;2,3076;2;75;8;Champs-Élysées Avenue​;CHE
